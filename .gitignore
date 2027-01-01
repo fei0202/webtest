@@ -1,0 +1,26 @@
+# Dependencies / build output
+node_modules
+dist
+*.tsbuildinfo
+*.tar.gz
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-service-account*.json
+.firebaserc
+.firebase/
+.idx/integrations.json
+
+# Runtime data
+uploads/*
+!uploads/.gitkeep
+*.sql
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/

@@ -4,6 +4,8 @@
 
 *Bilingual (Chinese/English) website and admin panel for FRC Team 10390 GOOGIRL, an all-female robotics team from Taiwan.*
 
+![網站操作示範：瀏覽各區塊、開啟獎項列表、切換英文](docs/demo.gif)
+
 ## 功能
 
 - 中文／英文切換、響應式版面
